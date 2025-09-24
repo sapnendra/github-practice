@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #393939;
+}
+
+h1 {
+    font-size: 70px;
+    color: red;
+}
+
+button {
+    color: #fff;
+    padding: 20px 50px;
+    border-radius: 15px;
+    border: none;
+    font-size: 30px;
+    background-color: red;
+}
